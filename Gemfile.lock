@@ -176,9 +176,10 @@ GEM
       prettyprint
     prettyprint (0.2.0)
     prism (1.6.0)
-    pry (0.15.2)
+    pry (0.16.0)
       coderay (~> 1.1)
       method_source (~> 1.0)
+      reline (>= 0.6.0)
     psych (5.2.6)
       date
       stringio
@@ -330,7 +331,7 @@ DEPENDENCIES
   brakeman
   debug
   kamal
-  pry (~> 0.15.2)
+  pry (~> 0.16.0)
   puma (>= 5.0)
   rails (~> 8.0.3)
   rubocop-rails-omakase
